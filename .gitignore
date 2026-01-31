@@ -1,0 +1,28 @@
+# 의존성 (Dependencies)
+node_modules/
+.pnp
+.pnp.js
+
+# 빌드 결과물 (Production)
+dist/
+build/
+
+# 로그 (Logs)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS 메타데이터 (OS Metadata)
+.DS_Store
+Thumbs.db
+
+# 환경 변수 및 비밀키 (Secret / Environment variables)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE 설정 (Optional)
+.vscode/
+.idea/
